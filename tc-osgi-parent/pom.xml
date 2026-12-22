@@ -155,7 +155,7 @@
 								<goal>jdeb</goal>
 							</goals>
 							<configuration>
-								<deb>${project.build.directory}/${project.artifactId}-${build}_${versiontimestamp}_all.deb</deb>
+								<deb>${project.build.directory}/${project.artifactId}-${project.version}_${versiontimestamp}_all.deb</deb>
 								<verbose>true</verbose>
 								<controlDir>${project.build.directory}/${project.artifactId}-${project.version}/DEBIAN</controlDir>
 								<dataSet>
